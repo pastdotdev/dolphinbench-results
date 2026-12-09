@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use these results, cite this repository and the DolphinBench paper."
+title: "past.dev on DolphinBench: harness and per-task results"
+type: software
+authors:
+  - name: "Past Corp"
+    website: "https://past.dev"
+repository-code: "https://github.com/pastdotdev/dolphinbench-results"
+url: "https://past.dev/benchmarks/dolphinbench"
+license: MIT
+version: "1.0"
+date-released: "2026-12-09"
+keywords:
+  - past.dev
+  - dolphinbench
+  - agent memory
+  - memory benchmark
+abstract: >-
+  past.dev, a long-term memory API for AI agents, passed 520 of 600 DolphinBench
+  tasks with its own agent and 490 of 600 on Hermes Agent, both with GPT 5.6 Luna.
+  past.dev ran both results. This repository holds the harness and the per-task records.
+references:
+  - type: article
+    title: "DolphinBench: Mapping the Pareto Frontier of Agent Memory"
+    authors:
+      - family-names: "Rathi"
+        given-names: "Soumil"
+      - family-names: "Yadav"
+        given-names: "Deshraj"
+      - family-names: "Singh"
+        given-names: "Taranjeet"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2609.24971"
+    url: "https://arxiv.org/abs/2609.24971"
+  - type: software
+    title: "DolphinBench"
+    authors:
+      - name: "Mem0"
+    repository-code: "https://github.com/mem0ai/dolphinbench"
+    commit: "81cb6f8405b40a9e76089cef650806a80af06ea2"
+    license: Apache-2.0

@@ -11,7 +11,7 @@ at 16:05 CDT, after the original run's first three launches, and the earlier ver
 | Placeholder | Stands for |
 |---|---|
 | `/path/to/dolphinbench` | The DolphinBench checkout at commit `81cb6f8`, where every stage ran and wrote its output under `tmp/` |
-| `/path/to/benchmarks/dolphin` | This folder |
+| `/path/to/benchmarks/dolphin` | This repository (the `dolphin/` folder of pastdotdev/benchmarks when the runs were made) |
 | `/path/to/run-config` | A folder holding the env files below |
 
 | File | |

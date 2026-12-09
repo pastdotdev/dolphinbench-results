@@ -19,4 +19,4 @@ Agent model: $7.51. Memory processing: $8.27.
 - past.dev's recall for each request is placed before it (`memory_at_start` in the test records), and the agent can recall again with `past_recall`.
 - These are the records of the ZIP submitted to DolphinBench (SHA-256 `ec59d4bfc153239c2142e1ea6f50ea2c36812b4d09a4cfb3518038244c9e3933`), which DolphinBench's validator accepts at 520 of 600. The judge ran through OpenRouter, pinned to its Azure provider; OpenRouter's extra judge message fields (`refusal`, `reasoning`, `reasoning_details`) were removed from 576 grade files before packaging.
 - Costs are what OpenRouter reported for every agent call, plus the past.dev credits billed, at list price ($0.30 per 1,000).
-- [How this run was produced](../../README.md#pastdevs-own-agent)
+- [How this run was produced](../../REPORT.md#pastdevs-own-agent)

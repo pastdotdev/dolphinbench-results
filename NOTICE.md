@@ -2,7 +2,7 @@
 
 ## DolphinBench
 
-This folder runs [DolphinBench](https://github.com/mem0ai/dolphinbench) by Mem0, licensed under
+This repository runs [DolphinBench](https://github.com/mem0ai/dolphinbench) by Mem0, licensed under
 the Apache License 2.0, at commit `81cb6f8`.
 
 - **Code.** The harness imports DolphinBench's runner, adapters, app connection, record types and
@@ -12,7 +12,7 @@ the Apache License 2.0, at commit `81cb6f8`.
   stage loops of DolphinBench's runner (`harness/runner.py`). The `IDENTITY` paragraph in
   `past_harness.py` is adapted from DolphinBench's `harness/benchmark_soul.md`, with the agent's
   name removed. These adapted portions remain under the Apache License 2.0; the rest of this
-  folder is under this repository's MIT license.
+  repository is under this repository's MIT license.
 - **Records.** The files in `results/` contain DolphinBench content: its personas' history
   messages, its test requests, its simulated app data and its grading requirements, alongside
   model-generated answers, tool calls and judge verdicts. The DolphinBench-derived content keeps
